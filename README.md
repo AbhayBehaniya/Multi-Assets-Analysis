@@ -96,26 +96,32 @@ Analyzes portfolio exposure based on investor risk appetite.
 
 # Repository Structure
 
-```
--multi-assets-portfolio-analysis-
+``
 
+Multi-Assets-Analysis/
 │
-├── 01_raw_data/
-│   └── stock_name.xlsx
-|    |__Dim_investor
-|    |_Dim_Transactions
-|
-├── 02_powerbi_report/
-│   └──  Multi Assets Analysis.pbix
+├── Assets/
+│   └── (Project assets and resources)
 │
-├── 03_documentation/
-│   ├── Business_Requirements.pdf
-│   └── Dashboard_Screenshots/
+├── Raw_Data/
+│   ├── Stock_Data/
+│   ├── Dim_Investors/
+│   └── Dim_Transactions/
 │
-├── assets
-│   
-├── README.md
-```
+├── Report/
+│   └── Multi-Assets-Analysis.pbix
+│
+├── Documentation/
+│   └── Business_Requirements.pdf
+│
+├── Screenshots/
+│   ├── home_page.png
+│   ├── Stock_analysis.png
+│   ├── Crypto_analysis.png
+│   ├── Investor_analysis.png
+│   └── Risk Profile analysis.png
+│
+└── README.md
 
 ---
 
